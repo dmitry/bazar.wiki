@@ -1,0 +1,1 @@
+- https://github.com/mriddle/garage-sale

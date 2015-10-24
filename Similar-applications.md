@@ -1,1 +1,2 @@
 - https://github.com/mriddle/garage-sale (example: https://mriddle-garage-sale.herokuapp.com/)
+- https://github.com/mriddle/stuff-for-sale

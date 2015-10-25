@@ -25,3 +25,8 @@
 - Not functional
 - Не работает
 - No funciona
+
+### More here
+
+- http://pages.ebay.com/help/sell/contextual/condition_1.html
+- http://pages.ebay.com/help/sell/contextual/condition_6.html

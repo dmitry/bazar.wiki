@@ -1,0 +1,4 @@
+- Electronics / Electrónica / Электроника
+- Books / Libros / Книги
+- Sports equipment / Equipo deportivo / Спортивный инвентарь
+- Other / Otro / Другое

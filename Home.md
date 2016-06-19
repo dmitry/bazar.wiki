@@ -4,3 +4,4 @@ Welcome to the bazar wiki!
 - [[Similar applications]]
 - [[Conditions]]
 - [[Cheatsheets]]
+- [[Translation services]]

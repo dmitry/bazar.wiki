@@ -1,1 +1,2 @@
 - https://translate.yandex.com/
+- https://www.freetranslation.com/
